@@ -1,0 +1,522 @@
+{
+ "version": "1.1.6",
+ "accessed": "2026-12-02",
+ "events": [
+  {
+   "id": "E1-01",
+   "figure": 1,
+   "panel": "A",
+   "series": "ers_hired_labor",
+   "anchor_year": 2021,
+   "period": "2018–2022",
+   "title": "ERS hired labor input: the largest annual swings since 1948",
+   "magnitude": "Index 105.6 (2018) → 125.4 (2019, +18.8%) → 90.7 (2021, −27.5%) → 104.0 (2022); 2002 = 100.",
+   "observation_status": "Verified",
+   "explanation_status": "Unresolved",
+   "explanation": "Real hired-labor spending in the ERS farm accounts barely moved (−0.4% in 2019, −4.7% in 2021), so the swing is in the quality-adjusted quantity index, not in spending. ERS builds the index from hours and compensation by worker group (BEA national accounts and Current Population Survey data), and the June 2026 release revised some factor-input measures. The available data do not show which component moved.",
+   "economic_relevance": "The index feeds the ERS total input index (which fell 5.8% in 2021), so measured productivity rises and falls with it.",
+   "uncertainty": "Cause not established. Needs the ERS components or earlier releases, which are not part of this study.",
+   "sources": [
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Agricultural Productivity in the United States, Table 1",
+     "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states",
+     "published": "updated 2026-06-02",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Agricultural Productivity in the United States: Methods",
+     "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+     "published": "updated 2026-07-20",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Agricultural Productivity in the United States: Update and Revision History",
+     "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/update-and-revision-history",
+     "published": "June 30, 2026 release",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why did hired labor input swing between 2019 and 2021?",
+   "summary": "The ERS index jumped 18.8% in 2019 and fell 27.5% in 2021, while real hired-labor spending barely moved. The cause is not established."
+  },
+  {
+   "id": "E1-02",
+   "figure": 1,
+   "panel": "A",
+   "series": "ers_equipment",
+   "anchor_year": 2015,
+   "period": "2002–2022",
+   "title": "Durable equipment input peaked in 2015",
+   "magnitude": "Index 100 (2002) → 146.9 (2015) → 139.8 (2022).",
+   "observation_status": "Verified",
+   "explanation_status": "Plausible",
+   "explanation": "Real farm investment in vehicles and machinery averaged $36.5B a year in 2011–2014 (peak $40.5B in 2014) against $24.0B in 2002–2010 and $27.6B in 2016–2022. ERS measures equipment services from capital stocks with multi-year service lives (9 years for tractors, 17 for other machinery), so services build up after investment and decline as it slows.",
+   "economic_relevance": "Equipment services grew faster than output while total inputs stayed flat, so the input mix shifted toward capital services; these aggregate indices do not identify substitution between specific inputs.",
+   "uncertainty": "A timing comparison with few annual points; the lag between investment and services is not fixed. ERS capital-stock detail was not used.",
+   "sources": [
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Agricultural Productivity in the United States, Table 1",
+     "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states",
+     "published": "updated 2026-06-02",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Agricultural Productivity in the United States: Methods",
+     "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+     "published": "updated 2026-07-20",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why did equipment input peak in 2015?",
+   "summary": "Equipment services peaked a year after a 2011–2014 investment surge, consistent with how ERS measures capital services."
+  },
+  {
+   "id": "E1-03",
+   "figure": 1,
+   "panel": "B",
+   "series": "census_short",
+   "anchor_year": 2017,
+   "period": "2002–2022",
+   "title": "The mix of hired-worker reports moved toward longer-duration reports",
+   "magnitude": "Short-duration reports −45.8%, longer-duration +12.3%, all reports −28.1%; longer-duration share 30.6% → 47.7%.",
+   "observation_status": "Verified",
+   "explanation_status": "Unresolved",
+   "explanation": "Farms reported far fewer workers employed under 150 days. The Census does not record why: crop mix, mechanization, contract labor and H-2A use can all change short engagements, and these data do not separate them. Reports count workers per farm, not unique people.",
+   "economic_relevance": "Real hired-labor spending per report doubled ($9,560 → $19,139) as reports fell.",
+   "uncertainty": "Drivers not separated. These are counts of reports, not tracked individuals, so they do not show workers moving from short to longer engagements. ERS hired labor input moved differently (+4.0%) because it measures quality-adjusted labor, not reports.",
+   "sources": [
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "Census of Agriculture, 2002 and 2022 (Quick Stats bulk economics file)",
+     "url": "https://www.nass.usda.gov/AgCensus/",
+     "published": "Quick Stats release 2026-10-31",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "2022 Census of Agriculture, Volume 1, Appendix B (General Explanation)",
+     "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+     "published": "2024",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "How did hired workforce composition change?",
+   "summary": "Short-duration reports fell 45.8% and longer-duration reports rose 12.3%, so the longer-duration share rose from 30.6% to 47.7%."
+  },
+  {
+   "id": "E1-04",
+   "figure": 1,
+   "panel": null,
+   "series": null,
+   "anchor_year": null,
+   "period": "2002–2022",
+   "title": "Real hired-labor expenditure per Census report doubled",
+   "magnitude": "$9,560 (2002) → $19,139 (2022), +100.2%; real hired-labor expense +44.0% while reports fell 28.1%; real contract-labor expense +87.7%.",
+   "observation_status": "Verified",
+   "explanation_status": "Plausible",
+   "explanation": "Longer engagements per report and higher real compensation are both consistent with the rise. The Census records neither hours nor wage rates, so the two cannot be separated.",
+   "economic_relevance": "Farms spent more on hired labor in real terms while reporting fewer workers.",
+   "uncertainty": "Expenditure per report is not an average wage or the cost of one person; one worker reported by several farms is counted more than once.",
+   "sources": [
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "Census of Agriculture, 2002 and 2022 (Quick Stats bulk economics file)",
+     "url": "https://www.nass.usda.gov/AgCensus/",
+     "published": "Quick Stats release 2026-10-31",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "2022 Census of Agriculture, Volume 1, Appendix B (General Explanation)",
+     "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+     "published": "2024",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why did real hired-labor expenditure per report rise?",
+   "summary": "Real spending per Census report doubled, from $9,560 to $19,139. It is not a wage, and its drivers cannot be separated with these data."
+  },
+  {
+   "id": "E2-01",
+   "figure": 2,
+   "panel": "b",
+   "series": "h2a",
+   "anchor_year": null,
+   "period": "FY2026 (numerator) / 2022 (denominator)",
+   "title": "H-2A certifications concentrate in specialty-crop counties and the South",
+   "magnitude": "Specialty-crop counties hold 38.1% of positions in 256 of 3,014 counties (pooled index 24.9 vs 19.9 overall); the South holds 51.5% of positions.",
+   "observation_status": "Verified",
+   "explanation_status": "Plausible",
+   "explanation": "ERS reports that fruit, tree nut, vegetable and melon jobs made up about two-thirds of H-2A certifications in 2019 and that Florida-based labor contractors sponsor many out-of-state H-2A jobs. Labor-intensive, seasonal harvests in these systems are consistent with the concentration.",
+   "economic_relevance": "Where specialty crops are grown, hired and H-2A labor form a large part of operating costs (median labor share 29.9% in specialty-crop counties).",
+   "uncertainty": "About 44% of positions are filed by labor contractors, so the crop they serve is not observed; FY2026 positions are not workers or visas.",
+   "sources": [
+    {
+     "org": "U.S. Department of Labor, Office of Foreign Labor Certification",
+     "title": "H-2A Disclosure Data, FY2026 Q4",
+     "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+     "published": "FY2026 Q4",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Examining the Growth in Seasonal Agricultural H-2A Labor (EIB-226)",
+     "url": "https://www.ers.usda.gov/publications/pub-details?pubid=102014",
+     "published": "August 2021",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Florida, California, and Georgia accounted for one-third of H-2A jobs in FY 2022 (Charts of Note)",
+     "url": "https://www.ers.usda.gov/data-products/charts-of-note/chart-detail?chartId=106604",
+     "published": "2023",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Which production systems account for H-2A certifications?",
+   "summary": "Specialty-crop counties hold 38.1% of FY2026 positions; about 44% of positions are filed by labor contractors, so crops are not directly observed."
+  },
+  {
+   "id": "E2-02",
+   "figure": 2,
+   "panel": "a",
+   "series": "reports",
+   "anchor_year": null,
+   "period": "2002–2022",
+   "title": "Kentucky counties lost most of their short-duration hired-worker reports",
+   "magnitude": "Median Kentucky county: all reports −66%, short-duration reports −75.5% (U.S. county median −41.7%). Kentucky's real tobacco cash receipts fell 65% ($0.69B → $0.24B).",
+   "observation_status": "Verified",
+   "explanation_status": "Plausible",
+   "explanation": "The 2004 tobacco buyout ended quotas and price supports. ERS reports that tobacco farm numbers fell by more than half after it. Tobacco harvesting is labor-intensive, so the coincidence is consistent with the decline.",
+   "economic_relevance": "A policy-driven change in what farms grow can reshape local hired-labor demand.",
+   "uncertainty": "County tobacco data are not part of this study, so the link is an association, not a demonstrated cause.",
+   "sources": [
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "Census of Agriculture, 2002 and 2022 (Quick Stats bulk economics file)",
+     "url": "https://www.nass.usda.gov/AgCensus/",
+     "published": "Quick Stats release 2026-10-31",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Economic Information Bulletin 60 (tobacco policy reform and the 2004 buyout)",
+     "url": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/44440/10973_eib60_1_.pdf?v=47115",
+     "published": "2009",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why did Kentucky lose so many short-duration reports?",
+   "summary": "Kentucky's decline coincides with the end of tobacco quotas in 2004; the link is plausible, not demonstrated."
+  },
+  {
+   "id": "E2-03",
+   "figure": 2,
+   "panel": "b",
+   "series": "h2a_density",
+   "anchor_year": null,
+   "period": "FY2026 / 2022",
+   "title": "The highest H-2A densities are in southeast Georgia and central Florida",
+   "magnitude": "Clinch, GA 99.1; Hillsborough, FL 81.8; Echols, GA 69.8 certified positions per 1,000 acres operated (counties meeting the 20,000-acre, 50-farm rule).",
+   "observation_status": "Verified",
+   "explanation_status": "Unresolved",
+   "explanation": "County sales composition is available only by commodity group, and positions follow places of employment listed on certifications. These data cannot say which crops the workers serve.",
+   "economic_relevance": "Very high densities mark places where seasonal foreign labor is concentrated relative to farmland.",
+   "uncertainty": "Commodity detail and the role of labor contractors remain unknown.",
+   "sources": [
+    {
+     "org": "U.S. Department of Labor, Office of Foreign Labor Certification",
+     "title": "H-2A Disclosure Data, FY2026 Q4",
+     "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+     "published": "FY2026 Q4",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "Census of Agriculture, 2002 and 2022 (Quick Stats bulk economics file)",
+     "url": "https://www.nass.usda.gov/AgCensus/",
+     "published": "Quick Stats release 2026-10-31",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Where is H-2A density highest, and why?",
+   "summary": "Southeast Georgia and central Florida have the highest positions per 1,000 acres; the crops involved cannot be identified from these data."
+  },
+  {
+   "id": "E3-01",
+   "figure": 3,
+   "panel": null,
+   "series": "margin",
+   "anchor_year": null,
+   "period": "2022",
+   "title": "Labor share and margins: a mechanical component",
+   "magnitude": "Rank correlation of margin with labor share −0.43; with margin measured before labor expense +0.07.",
+   "observation_status": "Verified",
+   "explanation_status": "Verified",
+   "explanation": "Labor expenses enter the cash income margin directly, which creates a mechanical component in the observed association. When labor expenses are added back, the rank correlation weakens from −0.43 to +0.07. This shows sensitivity to the accounting definition, not the causal effect of labor spending. With other quantities held fixed, a higher labor expense lowers the margin; across counties those quantities also differ. Adding back labor is an accounting comparison, not an estimate for farms operating without labor costs.",
+   "economic_relevance": "The negative association does not show that labor-intensive systems are less profitable.",
+   "uncertainty": "County-level (ecological) data, 2022 only.",
+   "sources": [
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "Census of Agriculture, 2002 and 2022 (Quick Stats bulk economics file)",
+     "url": "https://www.nass.usda.gov/AgCensus/",
+     "published": "Quick Stats release 2026-10-31",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why do higher labor shares go with lower margins?",
+   "summary": "Labor expenses enter the margin directly, creating a mechanical component. With labor added back, the rank correlation weakens from −0.43 to +0.07."
+  },
+  {
+   "id": "E3-02",
+   "figure": 3,
+   "panel": null,
+   "series": "precision",
+   "anchor_year": null,
+   "period": "2022",
+   "title": "Precision adoption is highest in grain and oilseed counties",
+   "magnitude": "Median adoption 23.4% in grain and oilseed counties against 4.4% in specialty-crop counties.",
+   "observation_status": "Verified",
+   "explanation_status": "Plausible",
+   "explanation": "ERS reports that guidance systems are used on more than half of the acreage of major row crops (corn, soybeans, cotton, rice, sorghum, winter wheat) and that adoption is higher on larger row-crop farms. National adoption data for livestock are not available in that report.",
+   "economic_relevance": "Technology adoption follows what a county produces as well as its economic scale.",
+   "uncertainty": "Ecological association; adoption by farm type within each county is not observed.",
+   "sources": [
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "Census of Agriculture, 2002 and 2022 (Quick Stats bulk economics file)",
+     "url": "https://www.nass.usda.gov/AgCensus/",
+     "published": "Quick Stats release 2026-10-31",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Precision Agriculture in the Digital Era: Recent Adoption on U.S. Farms (EIB-248)",
+     "url": "https://www.ers.usda.gov/publications/pub-details?pubid=105893",
+     "published": "February 2023",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why do grain counties adopt precision agriculture more?",
+   "summary": "Guidance systems are used on most major row-crop acreage, and larger row-crop farms adopt more (ERS)."
+  },
+  {
+   "id": "E4-01",
+   "figure": 4,
+   "panel": "nci",
+   "series": "nci",
+   "anchor_year": 2011,
+   "period": "2009–2011",
+   "title": "Income rose with crop and livestock receipts",
+   "magnitude": "Real net cash income $99.1B (2009) → $158.9B (2011); 2010–2011 change $32.1B: feed crops $19.9B (corn $18.4B), meat animals $17.3B, dairy $9.7B; higher cash expenses −$27.4B.",
+   "observation_status": "Verified",
+   "explanation_status": "Unresolved",
+   "explanation": "The accounting contributors are exact. The market reasons behind higher receipts are not established from the data used here.",
+   "economic_relevance": "Higher incomes in 2011–2014 coincided with record machinery investment (Figure 1).",
+   "uncertainty": "Prices and quantities are not separated in cash receipts.",
+   "sources": [
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why did income rise between 2009 and 2011?",
+   "summary": "Feed crops (mainly corn), meat animals and dairy added most of the gain; higher cash expenses offset part of it."
+  },
+  {
+   "id": "E4-02",
+   "figure": 4,
+   "panel": "nci",
+   "series": "nci",
+   "anchor_year": 2016,
+   "period": "2012–2016",
+   "title": "Income fell as crop and livestock receipts declined",
+   "magnitude": "Real net cash income $171.3B (2012) → $114.9B (2016); crop receipts −$58.1B, of which corn −$35.2B; livestock receipts −$19.5B; farm-related income −$16.2B; lower expenses offset $35.3B.",
+   "observation_status": "Verified",
+   "explanation_status": "Plausible",
+   "explanation": "ERS attributed the decline to slowing global demand, a strengthening dollar and large inventories that depressed crop and livestock prices.",
+   "economic_relevance": "The margin fell to 23.9% in 2016, close to its 2002 level.",
+   "uncertainty": "ERS's attribution describes market conditions; it is not estimated here.",
+   "sources": [
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Examining Farm Sector and Farm Household Income (Amber Waves)",
+     "url": "https://www.ers.usda.gov/amber-waves/2017/august/examining-farm-sector-and-farm-household-income",
+     "published": "August 2017",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why did income fall between 2012 and 2016?",
+   "summary": "Crop receipts fell $58.1B (corn $35.2B) and livestock receipts $19.5B; ERS links the decline to weaker demand, a stronger dollar and large inventories."
+  },
+  {
+   "id": "E4-03",
+   "figure": 4,
+   "panel": "gov",
+   "series": "gov_payments",
+   "anchor_year": 2019,
+   "period": "2019",
+   "title": "Market Facilitation Program payments",
+   "magnitude": "Government payments $25.5B (real), of which Market Facilitation Program $16.1B; 2015–2018 average $14.5B.",
+   "observation_status": "Verified",
+   "explanation_status": "Verified",
+   "explanation": "ERS reports that the 2019 increase came largely from Market Facilitation Program payments made in response to trade disruptions. The program line is published in the ERS farm accounts.",
+   "economic_relevance": "Payments kept net cash income from falling while receipts declined.",
+   "uncertainty": "None for the accounting; program effects on farm decisions are outside this study.",
+   "sources": [
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Agricultural Income and Finance Situation and Outlook: 2021 Edition (EIB-228)",
+     "url": "https://www.ers.usda.gov/media/8983/eib-228.pdf?v=21184",
+     "published": "2021",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "What raised government payments in 2019?",
+   "summary": "Market Facilitation Program payments of $16.1B (real) during trade disruptions."
+  },
+  {
+   "id": "E4-04",
+   "figure": 4,
+   "panel": "gov",
+   "series": "gov_payments",
+   "anchor_year": 2020,
+   "period": "2020",
+   "title": "Pandemic assistance",
+   "magnitude": "Government payments $51.1B (real): USDA pandemic assistance $26.3B, non-USDA pandemic assistance $6.6B, Market Facilitation Program $4.2B; 10.2% of gross cash income.",
+   "observation_status": "Verified",
+   "explanation_status": "Verified",
+   "explanation": "ERS identifies the Coronavirus Food Assistance Program (CFAP) and the Paycheck Protection Program as the main sources of 2020 assistance; the FIWS program lines separate USDA and non-USDA pandemic payments.",
+   "economic_relevance": "Net cash income rose $11.5B in 2020 although livestock receipts fell $14.5B. The 2020–2022 average therefore includes these payments.",
+   "uncertainty": "None for the accounting.",
+   "sources": [
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Agricultural Income and Finance Situation and Outlook: 2021 Edition (EIB-228)",
+     "url": "https://www.ers.usda.gov/media/8983/eib-228.pdf?v=21184",
+     "published": "2021",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "What raised government payments in 2020?",
+   "summary": "Pandemic assistance: $26.3B from USDA programs and $6.6B from non-USDA programs (real)."
+  },
+  {
+   "id": "E4-05",
+   "figure": 4,
+   "panel": "nci",
+   "series": "nci",
+   "anchor_year": 2022,
+   "period": "2021–2022",
+   "title": "A 2022 high for the period",
+   "magnitude": "Real net cash income $210.0B; 2021–2022 change $43.8B: poultry and eggs $27.7B, dairy $12.5B, feed crops $10.4B, oil crops $9.0B; government payments −$12.2B; higher expenses −$29.9B.",
+   "observation_status": "Verified",
+   "explanation_status": "Verified",
+   "explanation": "ERS reports record cash receipts in 2022 that resulted primarily from strong commodity prices, with production also strong.",
+   "economic_relevance": "The ending period of any comparison includes this unusually favorable year, which is why the headline uses 3-year averages.",
+   "uncertainty": "A single year; ERS revises recent years.",
+   "sources": [
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Farm Income and Wealth Statistics (data as of September 3, 2026)",
+     "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+     "published": "2026-09-03",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "U.S. farm operations report record cash receipts from commodity sales in 2022 (Charts of Note)",
+     "url": "https://www.ers.usda.gov/data-products/charts-of-note/107581",
+     "published": "2023",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why was 2022 the high point?",
+   "summary": "Record receipts driven mainly by prices, led by poultry, eggs and dairy, despite higher expenses."
+  },
+  {
+   "id": "E4-06",
+   "figure": 4,
+   "panel": "table",
+   "series": "precision",
+   "anchor_year": null,
+   "period": "2022",
+   "title": "Lower precision adoption in the $1 million-or-more class",
+   "magnitude": "46.8% ($500,000–$999,999) vs 39.3% ($1,000,000 or more), a 7.5-point gap; the hypothetical farm-type adjustment matches 4.3 points (58%).",
+   "observation_status": "Verified",
+   "explanation_status": "Plausible",
+   "explanation": "The top class has fewer grain and oilseed farms and more poultry, hog and dairy farms, whose farm types report lower adoption. If adoption depended only on farm type, that mix would produce most of the gap.",
+   "economic_relevance": "Economic size alone does not predict technology adoption.",
+   "uncertainty": "Adoption by farm type within economic class is not published; the remaining gap is unresolved.",
+   "sources": [
+    {
+     "org": "USDA National Agricultural Statistics Service",
+     "title": "Census of Agriculture, 2002 and 2022 (Quick Stats bulk economics file)",
+     "url": "https://www.nass.usda.gov/AgCensus/",
+     "published": "Quick Stats release 2026-10-31",
+     "accessed": "2026-12-02"
+    },
+    {
+     "org": "USDA Economic Research Service",
+     "title": "Precision Agriculture in the Digital Era: Recent Adoption on U.S. Farms (EIB-248)",
+     "url": "https://www.ers.usda.gov/publications/pub-details?pubid=105893",
+     "published": "February 2023",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "question": "Why is precision adoption lower in the highest economic class?",
+   "summary": "Its farm mix includes more poultry, hog and dairy farms; that mix matches 58% of the gap under a stated assumption."
+  }
+ ]
+}

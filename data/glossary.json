@@ -1,0 +1,1410 @@
+{
+ "version": "1.1.5",
+ "note": "Single source of truth for AgriWork terminology. Read by the website (glossary, figure key terms, contextual definitions) and exported to docs/research/GLOSSARY.md and metadata/catalog/terminology_registry.csv by tools/glossary/export_registry.py. Definitions were checked against the cited source documents (see docs/operations/SOURCE_VERIFICATION_v1.1.1.md).",
+ "categories": [
+  "Agriculture and production",
+  "Workforce",
+  "Technology",
+  "Agricultural economics",
+  "Statistics and measurement",
+  "Geography and maps",
+  "Organizations and data sources"
+ ],
+ "terms": [
+  {
+   "id": "agricultural-output",
+   "term": "Agricultural output",
+   "category": "Agriculture and production",
+   "figures": [
+    1
+   ],
+   "short": "The total quantity of crops, livestock and farm-related goods and services produced by U.S. farms, measured by USDA ERS as an index.",
+   "long": "ERS output is gross output leaving the farm (not value added). Individual products are combined into one quantity index using revenue shares as weights, so the index measures volume, not dollars.",
+   "unit": "Index (ERS publishes 2015 = 1; AgriWork rebases to 2002 = 100)",
+   "source": "USDA ERS, Agricultural Productivity in the United States (methods)",
+   "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+   "limits": "An index of quantity, not sales or income.",
+   "aliases": [
+    "farm output",
+    "output index"
+   ]
+  },
+  {
+   "id": "aggregate-inputs",
+   "term": "Aggregate production inputs",
+   "category": "Agriculture and production",
+   "figures": [
+    1
+   ],
+   "short": "All land, labor, capital and materials used in farm production, combined by USDA ERS into one quantity index.",
+   "long": "ERS weights each input by its share of total production cost. Labor, capital (equipment, buildings, land, inventories) and intermediate inputs (feed, seed, fertilizer, pesticides, energy, purchased services) are all included.",
+   "unit": "Index",
+   "source": "USDA ERS, Agricultural Productivity in the United States (methods)",
+   "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+   "limits": "\"Nearly unchanged\" aggregate inputs can hide offsetting changes: some inputs rose while others fell.",
+   "aliases": [
+    "total inputs",
+    "input index",
+    "aggregate inputs"
+   ]
+  },
+  {
+   "id": "tfp",
+   "term": "Total factor productivity",
+   "abbr": "TFP",
+   "category": "Agriculture and production",
+   "figures": [
+    1
+   ],
+   "short": "How much output is produced per unit of all inputs combined. When output grows faster than aggregate inputs, TFP rises.",
+   "long": "ERS defines TFP growth as the growth of aggregate output minus the growth of all inputs taken together, using Törnqvist index methods.",
+   "formula": "TFP index = output index ÷ aggregate input index",
+   "unit": "Index",
+   "source": "USDA ERS, Agricultural Productivity in the United States (methods)",
+   "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+   "limits": "Not labor productivity. It does not say which input or technology caused the growth.",
+   "aliases": [
+    "productivity"
+   ],
+   "expansion": "Total factor productivity"
+  },
+  {
+   "id": "durable-equipment-input",
+   "term": "Durable equipment input",
+   "category": "Agriculture and production",
+   "figures": [
+    1
+   ],
+   "short": "ERS's measure of the services provided by tractors, combines and other farm machinery, as an index.",
+   "long": "ERS treats capital input as a flow of services from the stock of each asset. Stocks are estimated by perpetual inventory and weighted by implicit rental prices.",
+   "unit": "Index",
+   "source": "USDA ERS, Agricultural Productivity in the United States (methods)",
+   "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+   "limits": "A service-flow index: not a count of machines, not machinery value and not machinery spending.",
+   "aliases": [
+    "equipment input",
+    "machinery input"
+   ]
+  },
+  {
+   "id": "capital-input",
+   "term": "Capital input",
+   "category": "Agriculture and production",
+   "figures": [
+    1
+   ],
+   "short": "The services of durable assets used in farming: equipment, buildings, land and inventories.",
+   "unit": "Index",
+   "source": "USDA ERS, Agricultural Productivity in the United States (methods)",
+   "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+   "limits": "AgriWork shows only the durable equipment component.",
+   "aliases": []
+  },
+  {
+   "id": "farm",
+   "term": "Farm (Census definition)",
+   "category": "Agriculture and production",
+   "figures": [
+    1,
+    4
+   ],
+   "short": "Any place from which $1,000 or more of agricultural products were produced and sold, or normally would have been sold, during the Census year.",
+   "unit": "Count of operations",
+   "source": "USDA NASS, 2022 Census of Agriculture, Vol. 1 Introduction (Farm definition)",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "The low threshold means many very small operations count as farms.",
+   "aliases": [
+    "farm count",
+    "farms",
+    "operations"
+   ]
+  },
+  {
+   "id": "production-system",
+   "term": "Production system (county)",
+   "category": "Agriculture and production",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "A county's agricultural specialization: the commodity group that made up at least half of its 2022 agricultural sales, or \"mixed\" if none did.",
+   "long": "Groups: grain and oilseed; specialty crops (fruit, tree nuts, berries, vegetables, nursery, greenhouse); cotton, tobacco and hay; cattle; dairy, poultry and hogs. Where withheld (D) sales make the outcome uncertain, the county is \"undetermined\".",
+   "formula": "Group sales ÷ county sales ≥ 50% (lower and upper bounds computed around withheld values)",
+   "unit": "Category",
+   "source": "AgriWork classification of USDA NASS 2022 Census Web Maps sales-composition data",
+   "url": "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/ag-census-web-maps/overview",
+   "limits": "Describes the county, not individual farms. Results were checked at 40% and 60% thresholds.",
+   "aliases": [
+    "agricultural specialization",
+    "specialization",
+    "commodity group"
+   ]
+  },
+  {
+   "id": "specialty-crops",
+   "term": "Specialty crops",
+   "category": "Agriculture and production",
+   "figures": [
+    3
+   ],
+   "short": "Fruit, tree nuts, berries, vegetables, melons, potatoes, and nursery and greenhouse products.",
+   "source": "USDA NASS 2022 Census Web Maps commodity groups",
+   "url": "https://www.nass.usda.gov/publications/agcensus/2022/online-resources/ag-census-web-maps/overview",
+   "aliases": [
+    "fruit and vegetables"
+   ]
+  },
+  {
+   "id": "mixed-county",
+   "term": "Mixed (no dominant group)",
+   "category": "Agriculture and production",
+   "figures": [
+    3
+   ],
+   "short": "A county where no single commodity group reached half of 2022 agricultural sales.",
+   "source": "AgriWork classification",
+   "aliases": [
+    "mixed"
+   ]
+  },
+  {
+   "id": "operating-expenses",
+   "term": "Operating expenses",
+   "category": "Agricultural economics",
+   "figures": [
+    3
+   ],
+   "short": "Farm production expenses reported in the Census, such as feed, fertilizer, chemicals, fuel, labor and rent.",
+   "unit": "Dollars (nominal)",
+   "source": "USDA NASS, Census of Agriculture (Quick Stats: EXPENSE TOTALS, OPERATING)",
+   "url": "https://www.nass.usda.gov/AgCensus/",
+   "aliases": [
+    "production expenses"
+   ]
+  },
+  {
+   "id": "hired-worker-reports",
+   "term": "Hired-worker reports",
+   "category": "Workforce",
+   "figures": [
+    1,
+    2,
+    4
+   ],
+   "short": "The number of hired farm workers reported by each farm in the Census of Agriculture, including paid family members and excluding contract laborers.",
+   "long": "Each farm reports its own workers, so a person hired by two farms is reported twice. Counts are farm reports, not unique people and not jobs.",
+   "unit": "Count of reports",
+   "source": "USDA NASS, 2022 Census of Agriculture, Appendix B (Hired farm labor)",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "Not people, jobs or hours. Workers supplied by labor contractors are not included.",
+   "aliases": [
+    "hired workers",
+    "worker reports",
+    "hired farm labor"
+   ]
+  },
+  {
+   "id": "longer-duration",
+   "term": "Longer-duration hired-worker reports",
+   "category": "Workforce",
+   "figures": [
+    1,
+    2
+   ],
+   "short": "Hired workers whom a farm reported as working 150 days or more on that farm during the year.",
+   "unit": "Count of reports",
+   "source": "USDA NASS, Census of Agriculture (LABOR, HIRED, GE 150 DAYS)",
+   "url": "https://www.nass.usda.gov/AgCensus/",
+   "limits": "150 days is the Census reporting cut-off. It does not mean the person worked all year, held a permanent job or was a single individual.",
+   "aliases": [
+    "150+ days",
+    "150 days or more"
+   ]
+  },
+  {
+   "id": "short-duration",
+   "term": "Short-duration hired-worker reports",
+   "category": "Workforce",
+   "figures": [
+    1,
+    2
+   ],
+   "short": "Hired workers whom a farm reported as working fewer than 150 days on that farm during the year.",
+   "unit": "Count of reports",
+   "source": "USDA NASS, Census of Agriculture (LABOR, HIRED, LT 150 DAYS)",
+   "url": "https://www.nass.usda.gov/AgCensus/",
+   "limits": "Describes time on one reporting farm, not a type of worker; a person may work short spells on several farms.",
+   "aliases": [
+    "<150 days",
+    "fewer than 150 days"
+   ]
+  },
+  {
+   "id": "longer-share",
+   "term": "Longer-duration share",
+   "category": "Workforce",
+   "figures": [
+    2
+   ],
+   "short": "The percentage of a county's hired-worker reports that are longer-duration (150 days or more).",
+   "formula": "Longer-duration reports ÷ (longer-duration + short-duration reports) × 100",
+   "unit": "Percent",
+   "source": "AgriWork, from USDA NASS Census of Agriculture",
+   "limits": "A share can rise even when the number of longer-duration reports falls, if short-duration reports fall faster.",
+   "aliases": [
+    "share of longer-duration reports"
+   ]
+  },
+  {
+   "id": "hired-labor-input",
+   "term": "Hired labor input (ERS)",
+   "category": "Workforce",
+   "figures": [
+    1
+   ],
+   "short": "USDA ERS's quality-adjusted index of the quantity of hired farm labor used in production.",
+   "long": "ERS builds it from hours worked and hourly compensation for hired workers, cross-classified by sex, age, education and employment class, so that higher-paid (higher marginal product) hours receive more weight. It is therefore not a simple count of hours.",
+   "unit": "Index",
+   "source": "USDA ERS, Agricultural Productivity in the United States (methods)",
+   "url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/methods",
+   "limits": "Not unadjusted hours and not a worker count. It cannot be divided into Census worker reports.",
+   "aliases": [
+    "labor input",
+    "quality-adjusted labor"
+   ]
+  },
+  {
+   "id": "contract-labor",
+   "term": "Contract labor",
+   "category": "Workforce",
+   "figures": [
+    3
+   ],
+   "short": "Workers supplied to a farm by a labor contractor or crew leader, paid through the contractor rather than as the farm's own employees.",
+   "source": "USDA NASS, 2022 Census of Agriculture, Appendix B",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "Contract-labor spending is in the Figure 3 labor share, but contract workers are not in Census hired-worker counts.",
+   "aliases": [
+    "labor contractor"
+   ]
+  },
+  {
+   "id": "h2a",
+   "term": "H-2A temporary agricultural program",
+   "abbr": "H-2A",
+   "category": "Workforce",
+   "figures": [
+    2
+   ],
+   "short": "A U.S. program that lets employers hire foreign workers for temporary or seasonal farm jobs after the Department of Labor certifies that qualified U.S. workers are not available and wages will not be undercut.",
+   "source": "U.S. Department of Labor, Office of Foreign Labor Certification",
+   "url": "https://www.dol.gov/agencies/eta/foreign-labor/programs/h-2a",
+   "aliases": [
+    "H-2A visa",
+    "temporary agricultural workers"
+   ],
+   "expansion": "H-2A temporary agricultural worker program"
+  },
+  {
+   "id": "certified-positions",
+   "term": "H-2A certified positions",
+   "category": "Workforce",
+   "figures": [
+    2
+   ],
+   "short": "The number of jobs approved on H-2A labor certifications (TOTAL_WORKERS_H2A_CERTIFIED) in a fiscal year.",
+   "unit": "Positions",
+   "source": "U.S. DOL OFLC, H-2A Disclosure Data FY2026",
+   "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "limits": "Not visas issued, not workers who arrived and not unique people. One worker can fill several certified jobs, and some jobs are never filled.",
+   "aliases": [
+    "certifications",
+    "positions"
+   ]
+  },
+  {
+   "id": "certification-intensity",
+   "term": "H-2A certification intensity index",
+   "category": "Workforce",
+   "figures": [
+    2
+   ],
+   "short": "FY2026 H-2A certified positions per 100 hired-worker reports in the 2022 Census of Agriculture.",
+   "long": "A scale measure that compares the size of recent H-2A certification activity with the size of a county's reported hired workforce. It can exceed 100 because the two counts come from different years and populations: certified positions are not workers, and the Census count excludes contract labor.",
+   "formula": "FY2026 certified positions ÷ 2022 hired-worker reports × 100",
+   "unit": "Positions per 100 reports",
+   "source": "AgriWork, from DOL OFLC and USDA NASS",
+   "limits": "Not a foreign-worker share, a replacement rate, a dependency rate, a visa count or a count of unique workers.",
+   "aliases": [
+    "H-2A index",
+    "intensity index"
+   ]
+  },
+  {
+   "id": "worksite-allocation",
+   "term": "Worksite allocation (H-2A)",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "The method used to place certified positions on the map: each certification's positions are split across its listed places of employment, and each place is located to a county from its ZIP code.",
+   "long": "Positions are divided in proportion to the workers listed at each place of employment (Addendum B). A ZIP code is assigned to the county holding the largest share of its land area in the Census 2020 ZCTA–county relationship file. Certifications without an addendum use the primary worksite county.",
+   "source": "AgriWork method (decision RD-007)",
+   "limits": "County values are estimates and can be fractional.",
+   "aliases": [
+    "allocation",
+    "Addendum B"
+   ]
+  },
+  {
+   "id": "migrant-worker",
+   "term": "Migrant farmworker (NAWS)",
+   "category": "Workforce",
+   "figures": [
+    1
+   ],
+   "short": "In the NAWS, a crop worker classified as migrant: one who held farm jobs more than 75 miles apart (\"follow the crop\") or travelled more than 75 miles between a home base and farm work (\"shuttle\").",
+   "source": "U.S. DOL, NAWS Public Access Data codebook (MIGRANT, MIGTYPE)",
+   "url": "https://www.dol.gov/agencies/eta/national-agricultural-workers-survey",
+   "limits": "Covers hired crop workers only; excludes livestock workers and H-2A visa holders.",
+   "aliases": [
+    "migrant"
+   ]
+  },
+  {
+   "id": "precision-agriculture",
+   "term": "Precision agriculture",
+   "category": "Technology",
+   "figures": [
+    3,
+    4
+   ],
+   "short": "Farming practices that use technology to improve productivity or efficiency by connecting the practice to a digital environment.",
+   "long": "Examples listed by NASS include GPS guidance, GPS yield monitoring and soil mapping, variable-rate input application, drones, electronic tagging, precision feeding and robotic milking. First collected in the 2022 Census.",
+   "source": "USDA NASS, 2022 Census of Agriculture, Appendix B (Use of precision agriculture practices)",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "Covers both crop and livestock practices (for example GPS guidance, electronic tagging, precision feeding, robotic milking). One indicator of technology use, not a comprehensive measure of all agricultural automation, mechanization or modernization. Available only for 2022.",
+   "aliases": [
+    "precision technology",
+    "GPS guidance"
+   ]
+  },
+  {
+   "id": "precision-rate",
+   "term": "Precision-agriculture adoption rate",
+   "category": "Technology",
+   "figures": [
+    3,
+    4
+   ],
+   "short": "The percentage of farms that reported using precision-agriculture practices.",
+   "formula": "Farms reporting precision agriculture ÷ all farms × 100",
+   "unit": "Percent of farms",
+   "source": "AgriWork, from USDA NASS 2022 Census",
+   "limits": "A county's rate counts farms, not acres or output. A median of county rates is not the share of all farms in a group.",
+   "aliases": [
+    "precision share",
+    "adoption rate"
+   ]
+  },
+  {
+   "id": "machinery-value",
+   "term": "Machinery and equipment value",
+   "category": "Technology",
+   "figures": [
+    3
+   ],
+   "short": "The Census estimate of the market value of all machinery and equipment on the farm.",
+   "unit": "Dollars",
+   "source": "USDA NASS, Census of Agriculture (MACHINERY TOTALS - ASSET VALUE)",
+   "url": "https://www.nass.usda.gov/AgCensus/",
+   "limits": "An asset value, not spending on machinery and not a count of machines.",
+   "aliases": [
+    "machinery assets"
+   ]
+  },
+  {
+   "id": "tractor-horsepower",
+   "term": "Tractors of 100 horsepower or more",
+   "category": "Technology",
+   "figures": [
+    3
+   ],
+   "short": "Tractors rated at 100 or more power-take-off (PTO) horsepower, counted in the Census machinery inventory. PTO horsepower is the power a tractor delivers to implements through its power-take-off shaft.",
+   "unit": "Count",
+   "source": "USDA NASS, Census of Agriculture (TRACTORS, GE 100 PTO HP)",
+   "url": "https://www.nass.usda.gov/AgCensus/",
+   "limits": "Shows the composition of the tractor inventory, not how tractors are used, and is not a measure of precision agriculture.",
+   "aliases": [
+    "tractor composition",
+    "PTO horsepower"
+   ]
+  },
+  {
+   "id": "internet-access",
+   "term": "Farm internet access",
+   "category": "Technology",
+   "figures": [
+    3
+   ],
+   "short": "The percentage of farms reporting internet access in the NASS Technology Use survey.",
+   "unit": "Percent of farms",
+   "source": "USDA NASS, Technology Use (Farm Computer Usage and Ownership)",
+   "url": "https://esmis.nal.usda.gov/concern/publications/h128nd689",
+   "limits": "Connectivity, not precision-agriculture adoption.",
+   "aliases": [
+    "connectivity"
+   ]
+  },
+  {
+   "id": "economic-class",
+   "term": "Economic class",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "A grouping of farms by the sum of the market value of agricultural products sold and Federal farm program payments, in the Census year.",
+   "long": "This is the formal Census definition. \"$1 million or more\" therefore means farms whose agricultural sales plus Federal farm program payments reached $1,000,000. Classes are mutually exclusive ranges in current (nominal) dollars, for example $500,000 to $999,999 and $1,000,000 or more; compact chart labels such as \"$500k–1M\" stand for these exact ranges.",
+   "formula": "Market value of products sold + Federal farm program payments",
+   "unit": "Dollar class",
+   "source": "USDA NASS, 2022 Census of Agriculture, Appendix B (Economic class of farms)",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "Economic size, not acreage. Nominal thresholds mean classes are not comparable across Census years.",
+   "aliases": [
+    "sales class",
+    "economic size"
+   ]
+  },
+  {
+   "id": "ag-sales",
+   "term": "Agricultural sales (market value of products sold)",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "The gross market value, before taxes and expenses, of all agricultural products sold or removed from the farm in the year.",
+   "source": "USDA NASS, 2022 Census of Agriculture, Appendix B",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "Excludes Federal farm program payments and farm-related income. Not profit.",
+   "aliases": [
+    "sales",
+    "market value"
+   ]
+  },
+  {
+   "id": "government-payments",
+   "term": "Federal farm program payments",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "Payments received by farms from federal agricultural programs.",
+   "source": "USDA NASS, 2022 Census of Agriculture, Appendix B",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "aliases": [
+    "government payments"
+   ]
+  },
+  {
+   "id": "net-cash-farm-income",
+   "term": "Net cash farm income (of the operation)",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "Total sales plus government payments and other farm-related income, minus total farm expenses. Depreciation is not subtracted.",
+   "formula": "Sales + government payments + farm-related income − farm expenses",
+   "unit": "Dollars (nominal)",
+   "source": "USDA NASS, 2022 Census of Agriculture, Appendix B",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "Not gross revenue and not a full measure of economic profit (no depreciation or unpaid family labor cost).",
+   "aliases": [
+    "net cash income",
+    "farm income"
+   ]
+  },
+  {
+   "id": "aggregate-net-loss",
+   "term": "Aggregate net loss",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "A negative total net cash farm income for a group of farms: their combined expenses exceeded their combined receipts.",
+   "limits": "Does not mean every farm in the group lost money.",
+   "aliases": [
+    "negative income",
+    "net loss"
+   ]
+  },
+  {
+   "id": "contribution-share",
+   "term": "National contribution share",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "One economic class's portion of a national total, such as its share of all farms or all sales.",
+   "formula": "Class total ÷ national total × 100",
+   "unit": "Percent",
+   "source": "AgriWork",
+   "limits": "When some classes are negative, positive shares can sum to more than 100% of net income.",
+   "aliases": [
+    "share of national total"
+   ]
+  },
+  {
+   "id": "within-class-rate",
+   "term": "Within-class rate",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "A percentage calculated inside one economic class, such as the share of that class's farms using precision agriculture.",
+   "formula": "Farms in the class with the practice ÷ all farms in the class × 100",
+   "unit": "Percent",
+   "source": "AgriWork",
+   "limits": "Rates do not add up to 100% across classes.",
+   "aliases": []
+  },
+  {
+   "id": "economic-concentration",
+   "term": "Economic concentration",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "The degree to which a large part of a total, such as sales or income, is held by a small part of the population.",
+   "limits": "AgriWork measures concentration in 2022 only, not how it changed.",
+   "aliases": [
+    "concentration"
+   ]
+  },
+  {
+   "id": "labor-expenditure-share",
+   "term": "Labor-expenditure share",
+   "category": "Agricultural economics",
+   "figures": [
+    3
+   ],
+   "short": "Hired plus contract labor expenses as a percentage of total operating expenses, for all farms in a county.",
+   "formula": "(Hired labor expense + contract labor expense) ÷ operating expenses × 100",
+   "unit": "Percent",
+   "source": "AgriWork, from USDA NASS 2022 Census",
+   "limits": "A share of spending, not the amount spent. A county with a low share can still spend a lot on labor.",
+   "aliases": [
+    "labor share",
+    "labor share of operating expenses"
+   ]
+  },
+  {
+   "id": "nominal-dollars",
+   "term": "Nominal dollars",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "Dollar amounts as recorded in the year they occurred, without adjusting for inflation.",
+   "aliases": [
+    "current dollars"
+   ]
+  },
+  {
+   "id": "real-dollars",
+   "term": "Real (inflation-adjusted) dollars",
+   "category": "Agricultural economics",
+   "figures": [
+    1,
+    3,
+    4
+   ],
+   "short": "Dollar amounts adjusted for general price changes so that different years can be compared. AgriWork expresses real values in constant 2022 dollars using the GDP price index.",
+   "formula": "Real value(year) = nominal value(year) × index(2022) ÷ index(year)",
+   "source": "AgriWork, using the BEA GDP price index published by ERS",
+   "aliases": [
+    "inflation adjustment",
+    "2022 dollars",
+    "constant dollars"
+   ]
+  },
+  {
+   "id": "gdp-price-index",
+   "term": "GDP price index",
+   "abbr": "GDP",
+   "category": "Agricultural economics",
+   "figures": [
+    3,
+    4
+   ],
+   "short": "The Bureau of Economic Analysis chain-type price index for gross domestic product, published by ERS with its farm income data. AgriWork rebases it to 2022 = 100 to express dollar values in 2022 terms.",
+   "source": "BEA, via USDA ERS Farm Income and Wealth Statistics",
+   "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+   "aliases": [
+    "deflator",
+    "gross domestic product"
+   ],
+   "expansion": "Gross domestic product",
+   "limits": "An economy-wide index, not a farm-specific price index."
+  },
+  {
+   "id": "index",
+   "term": "Index (2002 = 100)",
+   "category": "Statistics and measurement",
+   "figures": [
+    1
+   ],
+   "short": "A way to compare series with different units by expressing each year's value relative to the same series in a reference year.",
+   "long": "100 means no change from 2002. 127 means about 27% above the 2002 value; 54 means about 46% below it. An index value is not dollars, farms, machines or workers.",
+   "formula": "Index = observation value ÷ reference-year value × 100",
+   "unit": "Index points",
+   "source": "AgriWork",
+   "limits": "Shows relative change only. Two series at the same index value can have very different absolute sizes.",
+   "aliases": [
+    "indexed",
+    "rebased"
+   ]
+  },
+  {
+   "id": "reference-year",
+   "term": "Reference year",
+   "category": "Statistics and measurement",
+   "figures": [
+    1
+   ],
+   "short": "The year whose value is set to 100 in an index. AgriWork uses 2002, the first Census year in the study period.",
+   "aliases": [
+    "base year"
+   ]
+  },
+  {
+   "id": "percentage-change",
+   "term": "Percentage change",
+   "category": "Statistics and measurement",
+   "figures": [
+    1,
+    2
+   ],
+   "short": "The relative change in a value between two dates.",
+   "long": "Example: a share that moves from 30% to 45% has risen by 50% in relative terms (15 ÷ 30), but by 15 percentage points.",
+   "formula": "(new value − old value) ÷ old value × 100",
+   "unit": "Percent",
+   "aliases": [
+    "relative change",
+    "% change"
+   ]
+  },
+  {
+   "id": "percentage-point",
+   "term": "Percentage point",
+   "abbr": "pp",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    4
+   ],
+   "short": "The simple difference between two percentages, written pp. From 30% to 45% is +15 percentage points, which is a 50% relative increase. Figure 2 uses it for share change, and Figure 4 for changes in the cash income margin (for example 27.9% to 30.8% is +2.9 pp).",
+   "formula": "new percentage − old percentage",
+   "unit": "pp",
+   "aliases": [
+    "pp",
+    "points"
+   ],
+   "expansion": "Percentage point"
+  },
+  {
+   "id": "numerator-denominator",
+   "term": "Numerator and denominator",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3,
+    4
+   ],
+   "short": "The top and bottom of a ratio. In \"longer-duration reports ÷ all reports\", the numerator is longer-duration reports and the denominator is all reports.",
+   "limits": "A ratio can rise because its numerator rose or because its denominator fell.",
+   "aliases": [
+    "numerator",
+    "denominator"
+   ]
+  },
+  {
+   "id": "median",
+   "term": "Median",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "The middle value of a set of ordered observations, or the average of the two middle values when the number of observations is even.",
+   "limits": "A median of county percentages is not the same as the percentage of all farms in those counties (see pooled rate), and it does not describe a particular county or farm.",
+   "aliases": [
+    "middle value"
+   ],
+   "long": "It is the 50th percentile. At least half of the observations are at or below it and at least half are at or above it; with tied values, the numbers strictly above and below need not be equal. AgriWork reports medians of county values, and each median is calculated separately, so two medians (for example labor share and precision rate) need not belong to the same county."
+  },
+  {
+   "id": "quartile",
+   "term": "Quartile",
+   "category": "Statistics and measurement",
+   "figures": [
+    3
+   ],
+   "short": "The cut points at the 25th, 50th and 75th percentiles of a set of ordered observations: the first quartile (Q1), the median (Q2) and the third quartile (Q3).",
+   "aliases": [
+    "Q1",
+    "Q3"
+   ],
+   "long": "Roughly a quarter of observations lie below Q1 and roughly three quarters below Q3. With tied or discrete values the four groups need not be exactly equal in size. AgriWork uses the standard linear-interpolation definition (pandas default).",
+   "limits": "Quartiles describe observed values; they are not estimates of uncertainty."
+  },
+  {
+   "id": "iqr",
+   "term": "Interquartile range",
+   "abbr": "IQR",
+   "category": "Statistics and measurement",
+   "figures": [
+    3
+   ],
+   "short": "The spread of the middle half of a distribution. The interquartile interval runs from the first quartile (Q1, 25th percentile) to the third quartile (Q3, 75th percentile); the interquartile range is its width, Q3 − Q1.",
+   "formula": "IQR = Q3 − Q1",
+   "limits": "Describes the spread of observed values. It is not a confidence interval or a prediction band.",
+   "aliases": [
+    "middle half"
+   ],
+   "expansion": "Interquartile range",
+   "long": "In Figure 3, the horizontal arm of each cross spans the interquartile interval of the labor share, and the vertical arm spans the interquartile interval of the currently selected vertical measure (precision adoption, cash income margin or margin before labor expense) for the counties in that production system."
+  },
+  {
+   "id": "pooled-rate",
+   "term": "Pooled (farm-weighted) rate",
+   "category": "Statistics and measurement",
+   "figures": [
+    3
+   ],
+   "short": "A rate calculated from farm totals across all units in a group, for example all precision-using farms in grain and oilseed counties ÷ all farms in those counties.",
+   "limits": "Differs from the median of county-level rates because counties with more farms carry more weight.",
+   "aliases": [
+    "farm-weighted rate",
+    "pooled proportion"
+   ]
+  },
+  {
+   "id": "spearman",
+   "term": "Spearman's rank correlation (ρ)",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "A number from −1 to +1 describing how consistently two measures move together in rank order.",
+   "long": "Negative values mean that counties ranking higher on one measure tend to rank lower on the other; positive values mean they tend to rank higher on both; values near 0 mean little consistent (monotonic) association.",
+   "formula": "Pearson correlation of the ranks of the two variables",
+   "unit": "−1 to +1",
+   "limits": "An association, not a cause, and a county-level association, not a farm-level one. A value near zero does not rule out a non-monotonic relationship.",
+   "aliases": [
+    "rho",
+    "ρ",
+    "rank correlation"
+   ]
+  },
+  {
+   "id": "monotonic",
+   "term": "Monotonic association",
+   "category": "Statistics and measurement",
+   "figures": [
+    3
+   ],
+   "short": "A relationship where one measure tends to keep rising (or keep falling) as the other rises, not necessarily in a straight line.",
+   "aliases": []
+  },
+  {
+   "id": "correlation-causation",
+   "term": "Correlation and causation",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3,
+    4
+   ],
+   "short": "Two measures can move together without one causing the other; both may reflect a third factor such as crop mix, farm size or region.",
+   "limits": "This analysis describes associations. It does not establish causal relationships, and the absence of causal evidence is not evidence that no effect exists.",
+   "aliases": [
+    "causation",
+    "correlation"
+   ]
+  },
+  {
+   "id": "ecological",
+   "term": "Ecological interpretation",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "Interpreting patterns among aggregates (counties, production systems or economic classes) as descriptions of those aggregates. This is valid; the ecological fallacy is the error of assuming that a group-level pattern holds for the individual farms or workers within the groups.",
+   "aliases": [
+    "ecological fallacy"
+   ],
+   "limits": "A county association between, say, labor share and margin does not show that farms with higher labor shares have lower margins."
+  },
+  {
+   "id": "small-multiples",
+   "term": "Small multiples",
+   "category": "Statistics and measurement",
+   "figures": [
+    1,
+    3,
+    4
+   ],
+   "short": "A set of small charts of the same kind, one per group or measure, arranged for side-by-side comparison. Panels share scales where the measures match; when units differ (as in Figure 4) each panel has its own stated vertical scale.",
+   "aliases": [
+    "panels",
+    "faceted chart"
+   ],
+   "limits": "Compare positions across panels only where the scales are the same; where scales differ, compare shapes and timing."
+  },
+  {
+   "id": "suppressed",
+   "term": "Withheld value (D)",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "A Census value NASS withholds to avoid disclosing data for individual farms. AgriWork treats it as missing, never as zero.",
+   "source": "USDA NASS, 2022 Census of Agriculture, Introduction (symbols)",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "aliases": [
+    "(D)",
+    "suppressed",
+    "withheld"
+   ]
+  },
+  {
+   "id": "below-precision",
+   "term": "Below-precision value (Z)",
+   "category": "Statistics and measurement",
+   "figures": [
+    2
+   ],
+   "short": "A Census value that is less than half of the unit shown. It is small but not necessarily zero, so AgriWork does not use it as a zero or as a denominator.",
+   "source": "USDA NASS, 2022 Census of Agriculture, Introduction (symbols)",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "aliases": [
+    "(Z)"
+   ]
+  },
+  {
+   "id": "insufficient-denominator",
+   "term": "Insufficient denominator",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "A county ratio that AgriWork does not map or plot because its denominator is below the rule for that measure: 25 hired-worker reports in 2002 and 2022 (share change), 25 in 2022 (certification intensity), 25 longer-duration reports in 2002 (count change), 20,000 acres and 50 farms (density), 50 farms (Figure 3).",
+   "aliases": [
+    "small base",
+    "fewer than 25 reports"
+   ],
+   "long": "The thresholds flag ratios that can swing widely when a few reports or farms change. The underlying counts may still be published by NASS, so an insufficient denominator is not missing data.",
+   "limits": "A ratio below the threshold is not necessarily wrong or statistically invalid; it is excluded to avoid emphasizing unstable values."
+  },
+  {
+   "id": "census",
+   "term": "Census (complete count)",
+   "category": "Statistics and measurement",
+   "figures": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "short": "An attempt to collect data from every member of a population. The Census of Agriculture covers every U.S. farm every five years.",
+   "limits": "Even a census has non-response; NASS adjusts for it.",
+   "aliases": []
+  },
+  {
+   "id": "survey",
+   "term": "Sample survey and survey weights",
+   "category": "Statistics and measurement",
+   "figures": [
+    1
+   ],
+   "short": "A survey interviews a sample; weights scale each respondent so that estimates represent the whole population.",
+   "long": "AgriWork's NAWS estimates use the composite weight PWTYCRD, as DOL instructs, pooled over two fiscal years.",
+   "limits": "Design-based standard errors (balanced repeated replication) were not computed because the replicate weights are not in the public files used.",
+   "aliases": [
+    "weights",
+    "PWTYCRD",
+    "sampling"
+   ]
+  },
+  {
+   "id": "county",
+   "term": "County (and county equivalent)",
+   "category": "Geography and maps",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "The local government unit used for most county-level statistics, including parishes in Louisiana and boroughs in Alaska.",
+   "limits": "Some independent cities and Alaska areas are not reported separately by NASS.",
+   "aliases": [
+    "parish",
+    "borough"
+   ]
+  },
+  {
+   "id": "fips",
+   "term": "FIPS county code",
+   "abbr": "FIPS",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "A five-digit identifier for each county: two digits for the state and three for the county (Federal Information Processing Standards).",
+   "aliases": [
+    "Federal Information Processing Standards"
+   ],
+   "expansion": "Federal Information Processing Standards"
+  },
+  {
+   "id": "zip-zcta",
+   "term": "ZIP code and ZCTA",
+   "abbr": "ZCTA",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "ZIP codes are postal delivery areas. ZIP Code Tabulation Areas (ZCTAs) are Census Bureau areas that approximate them and can be matched to counties.",
+   "limits": "A ZCTA can cross county lines; AgriWork assigns it to the county with the largest share of its land area.",
+   "aliases": [
+    "ZIP",
+    "ZIP Code Tabulation Area"
+   ],
+   "expansion": "ZIP Code Tabulation Area"
+  },
+  {
+   "id": "choropleth",
+   "term": "Choropleth map",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "A map that colors each area by a value class.",
+   "limits": "Large counties draw the eye regardless of how much farming they have. AgriWork maps ratios, not totals, to reduce this effect.",
+   "aliases": [
+    "shaded map"
+   ]
+  },
+  {
+   "id": "diverging-scale",
+   "term": "Diverging color scale",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "Two ordered color ramps that extend in opposite directions from a neutral middle class around zero: one hue family for decreases (brown), another for increases (teal). Used in Figure 2 for signed change, both percentage-point change (the longer-duration share) and relative percent change (the number of longer-duration reports).",
+   "aliases": [],
+   "long": "For percentage-point change in the share, the neutral grey class covers −5 to less than +5 points; brown classes are larger decreases and teal classes are increases of 5 points or more. For percent change in the number of longer-duration reports, the neutral class covers −10% to under +11% (breaks are symmetric as ratios), and the extreme classes are 'more than halved' (below −50%) and 'at least doubled' (+100% or more). Within each family, stronger colors (darker in light mode, lighter in dark mode) mean larger changes."
+  },
+  {
+   "id": "sequential-scale",
+   "term": "Sequential color scale",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "An ordered single-hue color scale in which stronger colors represent larger values (darker in light mode, lighter in dark mode). Used in Figure 2 for densities and the intensity index, on whichever map shows one of those measures.",
+   "aliases": [],
+   "long": "In Figure 2 the ordered blues run from pale to dark in light mode and from dark to pale in dark mode, so higher values always have the strongest contrast with the map background. Either map a or map b can show a sequential measure, depending on the measures chosen. The legend shows the order in both themes."
+  },
+  {
+   "id": "albers",
+   "term": "Albers equal-area projection",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "A map projection that keeps areas in correct proportion. Alaska and Hawaii are moved and rescaled as insets.",
+   "aliases": [
+    "geoAlbersUsa",
+    "projection"
+   ]
+  },
+  {
+   "id": "not-reported",
+   "term": "Not reported separately",
+   "category": "Geography and maps",
+   "figures": [
+    2
+   ],
+   "short": "A map area for which NASS publishes no separate county value, for example some Virginia independent cities and Alaska boroughs. It is shown as an outlined blank area, not as zero.",
+   "aliases": []
+  },
+  {
+   "id": "census-region",
+   "term": "Census region",
+   "category": "Geography and maps",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "One of four U.S. Census Bureau regions: Northeast, Midwest, South and West.",
+   "aliases": [
+    "region",
+    "South",
+    "Midwest"
+   ]
+  },
+  {
+   "id": "usda",
+   "term": "U.S. Department of Agriculture",
+   "abbr": "USDA",
+   "category": "Organizations and data sources",
+   "figures": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "short": "The federal department responsible for agriculture, which includes NASS and ERS.",
+   "url": "https://www.usda.gov/",
+   "aliases": [],
+   "source": "U.S. Department of Agriculture"
+  },
+  {
+   "id": "nass",
+   "term": "National Agricultural Statistics Service",
+   "abbr": "NASS",
+   "category": "Organizations and data sources",
+   "figures": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "short": "The USDA agency that conducts the Census of Agriculture and agricultural surveys.",
+   "url": "https://www.nass.usda.gov/",
+   "aliases": [],
+   "source": "USDA National Agricultural Statistics Service"
+  },
+  {
+   "id": "ers",
+   "term": "Economic Research Service",
+   "abbr": "ERS",
+   "category": "Organizations and data sources",
+   "figures": [
+    1,
+    4
+   ],
+   "short": "The USDA agency that publishes the agricultural productivity accounts (Figure 1) and the farm income and value-added statistics (Figure 4).",
+   "url": "https://www.ers.usda.gov/",
+   "aliases": [],
+   "source": "USDA Economic Research Service"
+  },
+  {
+   "id": "census-of-agriculture",
+   "term": "Census of Agriculture",
+   "category": "Organizations and data sources",
+   "figures": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "short": "NASS's census of U.S. farms and ranches, taken every five years (2002, 2007, 2012, 2017 and 2022 in this study), which attempts to cover every farm in the country.",
+   "url": "https://www.nass.usda.gov/AgCensus/",
+   "aliases": [
+    "Ag Census"
+   ],
+   "long": "NASS mails report forms to all known and potential farm operations, follows up with nonrespondents, and adjusts the results for nonresponse, undercoverage and misclassification. Published values are therefore estimates of complete coverage, not a perfect enumeration.",
+   "source": "USDA NASS, 2022 Census of Agriculture, Volume 1, Appendix A (statistical methodology)",
+   "limits": "Values for small areas can be withheld (D) to protect individual farms."
+  },
+  {
+   "id": "quick-stats",
+   "term": "Quick Stats",
+   "category": "Organizations and data sources",
+   "figures": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "short": "NASS's public database of Census and survey statistics. AgriWork uses its bulk economics file released 31 October 2026.",
+   "url": "https://quickstats.nass.usda.gov/",
+   "aliases": [],
+   "source": "USDA NASS Quick Stats"
+  },
+  {
+   "id": "dol",
+   "term": "U.S. Department of Labor",
+   "abbr": "DOL",
+   "category": "Organizations and data sources",
+   "figures": [
+    2
+   ],
+   "short": "The federal department that certifies H-2A job orders and conducts the NAWS.",
+   "url": "https://www.dol.gov/",
+   "aliases": [],
+   "source": "U.S. Department of Labor"
+  },
+  {
+   "id": "oflc",
+   "term": "Office of Foreign Labor Certification",
+   "abbr": "OFLC",
+   "category": "Organizations and data sources",
+   "figures": [
+    2
+   ],
+   "short": "The DOL office that processes H-2A applications and publishes the disclosure data used here.",
+   "url": "https://www.dol.gov/agencies/eta/foreign-labor",
+   "aliases": [],
+   "source": "DOL Office of Foreign Labor Certification"
+  },
+  {
+   "id": "naws",
+   "term": "National Agricultural Workers Survey",
+   "abbr": "NAWS",
+   "category": "Organizations and data sources",
+   "figures": [
+    1
+   ],
+   "short": "A DOL survey of hired crop farmworkers that collects demographic, employment and migration information.",
+   "url": "https://www.dol.gov/agencies/eta/national-agricultural-workers-survey",
+   "limits": "Excludes livestock workers and H-2A visa holders.",
+   "aliases": [],
+   "source": "DOL National Agricultural Workers Survey"
+  },
+  {
+   "id": "bea",
+   "term": "Bureau of Economic Analysis",
+   "abbr": "BEA",
+   "category": "Organizations and data sources",
+   "figures": [
+    1,
+    3,
+    4
+   ],
+   "short": "The U.S. agency that produces GDP statistics and the GDP price index used to adjust for inflation, including the constant-2022-dollar values in Figure 4 (as published by ERS).",
+   "url": "https://www.bea.gov/",
+   "aliases": [],
+   "source": "U.S. Bureau of Economic Analysis"
+  },
+  {
+   "id": "fiscal-year",
+   "term": "Fiscal year",
+   "abbr": "FY",
+   "category": "Organizations and data sources",
+   "figures": [
+    2
+   ],
+   "short": "The federal budget year. FY2026 runs from 1 October 2025 to 30 September 2026.",
+   "aliases": [
+    "FY2026"
+   ]
+  },
+  {
+   "id": "gross-cash-income",
+   "term": "Gross cash farm income",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "The farm sector's cash receipts from crops and livestock, plus direct government payments and other farm-related income, in a year.",
+   "formula": "Crop receipts + livestock receipts + government payments + farm-related income",
+   "unit": "Billions of 2022 dollars",
+   "source": "USDA ERS, Farm Income and Wealth Statistics",
+   "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+   "limits": "Revenue before expenses. It is not net income (net cash farm income subtracts cash expenses) and not economic profit.",
+   "aliases": [
+    "gross cash income"
+   ]
+  },
+  {
+   "id": "cash-expenses",
+   "term": "Cash production expenses",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "Cash spent on farm production in a year: feed, livestock purchases, seed, fertilizer, fuel, labor, rent, interest and other items.",
+   "unit": "Billions of 2022 dollars",
+   "source": "USDA ERS, Farm Income and Wealth Statistics",
+   "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+   "limits": "Excludes depreciation and the value of inventory changes.",
+   "aliases": [
+    "cash expenses"
+   ]
+  },
+  {
+   "id": "net-farm-income",
+   "term": "Net farm income",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "The farm sector's income after all production expenses, including depreciation, and after counting the value of inventory changes and noncash income.",
+   "formula": "Gross farm income − total production expenses",
+   "unit": "Billions of 2022 dollars",
+   "source": "USDA ERS, Farm Income and Wealth Statistics",
+   "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+   "limits": "A sector total; it says nothing about how income is spread across farms.",
+   "aliases": []
+  },
+  {
+   "id": "cash-income-margin",
+   "term": "Cash income margin",
+   "category": "Agricultural economics",
+   "figures": [
+    3,
+    4
+   ],
+   "short": "Net cash income divided by gross cash income: how much of each dollar of cash income remains after cash expenses. For the farm sector (Figure 4) and for counties (Figure 3). Three-year averages are the mean of the three annual margins.",
+   "formula": "Net cash income ÷ gross cash income",
+   "unit": "Percent",
+   "source": "AgriWork, from USDA ERS, Farm Income and Wealth Statistics (sector) and the 2022 Census of Agriculture (counties)",
+   "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+   "limits": "Labor expense enters the margin directly, so with other quantities held fixed a higher labor expense lowers it; the county association with the labor share therefore has a mechanical component and is not, by itself, evidence about the effect of labor spending. A ratio of cash flows, not economic profit.",
+   "aliases": [
+    "margin"
+   ]
+  },
+  {
+   "id": "value-added",
+   "term": "Agricultural value added (gross and net)",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "The farm sector's own contribution to the economy: the value of what farms produce minus the goods and services they buy from other sectors. Net value added also subtracts capital consumption.",
+   "formula": "GVA = value of production − intermediate expenses − contract labor + net government transactions; NVA = GVA − capital consumption",
+   "unit": "Billions of 2022 dollars",
+   "source": "USDA ERS, Farm Income and Wealth Statistics",
+   "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+   "limits": "Measures the farm sector's direct contribution only; not sales, not the food and agriculture supply chain, and not a share of GDP.",
+   "aliases": [
+    "gross value added",
+    "net value added",
+    "GVA"
+   ]
+  },
+  {
+   "id": "three-year-average",
+   "term": "Three-year average comparison",
+   "category": "Statistics and measurement",
+   "figures": [
+    4
+   ],
+   "short": "Comparing the average of 2002–2004 with the average of 2020–2022, instead of the single years 2002 and 2022, so that one unusual year has less influence. Levels change in percent; the margin changes in percentage points.",
+   "formula": "Change (%) = 100 × (mean(2020–22) ÷ mean(2002–04) − 1); for the margin, change (pp) = 100 × (mean margin 2020–22 − mean margin 2002–04)",
+   "unit": "Percent or percentage points",
+   "source": "AgriWork",
+   "limits": "Reduces but does not remove sensitivity to the chosen years; 2020–22 includes pandemic assistance and record 2022 receipts.",
+   "aliases": [
+    "3-year average"
+   ]
+  },
+  {
+   "id": "workforce-density",
+   "term": "Workforce density",
+   "category": "Workforce",
+   "figures": [
+    2
+   ],
+   "short": "Census hired-worker reports per 1,000 acres of land in farms in a county.",
+   "formula": "1,000 × hired-worker reports ÷ acres of land in farms",
+   "unit": "Reports per 1,000 acres",
+   "source": "AgriWork, from USDA NASS, 2022 Census of Agriculture, Appendix B",
+   "url": "https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_1_US/",
+   "limits": "Favors counties with intensive crops on little land; mapped only for counties with at least 20,000 acres and 50 farms.",
+   "aliases": [
+    "reports per 1,000 acres"
+   ]
+  },
+  {
+   "id": "h2a-density",
+   "term": "H-2A certification density",
+   "category": "Workforce",
+   "figures": [
+    2
+   ],
+   "short": "FY2026 H-2A certified positions per 1,000 acres of land in farms (2022 Census) in a county.",
+   "formula": "1,000 × FY2026 certified positions ÷ acres of land in farms",
+   "unit": "Positions per 1,000 acres",
+   "source": "AgriWork, from DOL OFLC H-2A disclosure data and the 2022 Census",
+   "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "limits": "Positions are approved jobs, not workers, and the numerator (FY2026) and denominator (2022) come from different years. Mapped only for counties with at least 20,000 acres and 50 farms.",
+   "aliases": [
+    "positions per 1,000 acres"
+   ]
+  },
+  {
+   "id": "density-threshold",
+   "term": "Minimum denominator threshold",
+   "category": "Statistics and measurement",
+   "figures": [
+    2,
+    3
+   ],
+   "short": "A rule that leaves a county's ratio unmapped when its denominator is too small to be stable. Each measure has its own rule: 25 hired-worker reports in both 2002 and 2022 for the share change; 25 longer-duration reports in 2002 for the count change; 25 hired-worker reports in 2022 for the certification intensity index; 20,000 acres of land in farms and 50 farms for both densities; 50 farms in Figure 3.",
+   "unit": "Count",
+   "source": "AgriWork",
+   "limits": "Measures do not share the same eligible counties: for example, 2,918 counties are comparable for the share change but 2,738 meet the count-change rule.",
+   "aliases": [
+    "threshold"
+   ]
+  },
+  {
+   "id": "bootstrap-interval",
+   "term": "Bootstrap interval",
+   "category": "Statistics and measurement",
+   "figures": [
+    3
+   ],
+   "short": "A range for a statistic found by recomputing it on many resamples of the data drawn with replacement; the middle 95% of the resampled values forms a 95% percentile interval.",
+   "unit": "Same as the statistic",
+   "source": "AgriWork (1,000 resamples, seed 20261202)",
+   "limits": "Describes sampling variability among these counties, not error in the Census figures or a causal effect.",
+   "aliases": [
+    "95% interval"
+   ]
+  },
+  {
+   "id": "receipts-per-unit",
+   "term": "Receipts per unit of output",
+   "category": "Agricultural economics",
+   "figures": [
+    4
+   ],
+   "short": "Real cash receipts divided by the ERS output quantity index for the same commodity group: roughly how much revenue each unit of output brought in.",
+   "formula": "(Receipts_t ÷ Receipts_2002) ÷ (Output_t ÷ Output_2002) × 100",
+   "unit": "Index",
+   "source": "AgriWork, from USDA ERS farm income and productivity accounts",
+   "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+   "limits": "An implicit unit value, not a price index; it also moves when the commodity mix changes.",
+   "aliases": [
+    "implicit unit value"
+   ]
+  },
+  {
+   "id": "margin-before-labor",
+   "term": "Cash income margin before labor expense",
+   "category": "Agricultural economics",
+   "figures": [
+    3
+   ],
+   "short": "The cash income margin with hired and contract labor expense added back to net cash income. It shows whether the labor–margin association depends on labor expense being subtracted inside the margin.",
+   "formula": "(Net cash farm income + hired and contract labor expense) ÷ gross cash farm income",
+   "unit": "Percent",
+   "source": "AgriWork, from the 2022 Census of Agriculture",
+   "url": "https://www.nass.usda.gov/AgCensus/",
+   "limits": "An accounting comparison, not an estimate for farms operating without labor costs.",
+   "aliases": [
+    "margin before labor"
+   ]
+  }
+ ]
+}

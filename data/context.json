@@ -1,0 +1,398 @@
+{
+  "scope": {
+    "principal_period": "2002\u20132022 (Census years) and 1997\u20132023 (ERS annual)",
+    "contemporary_observation": "H-2A FY2026 (Oct 2025\u2013Sep 2026)"
+  },
+  "ers_change_2002_2022_pct": {
+    "output": 27.1,
+    "total_inputs": 0.1,
+    "tfp": 27.0,
+    "hired_labor_input": 4.0,
+    "total_labor_input": -4.2,
+    "self_employed_labor_input": -8.3,
+    "durable_equipment_input": 39.8,
+    "land_input": -6.4,
+    "intermediate_inputs": 4.1,
+    "output_2002_2023": 30.8
+  },
+  "census": {
+    "farms_2002": 2128982,
+    "farms_2022": 1900487,
+    "farms_change_pct": -10.7,
+    "acres_change_pct": -6.2,
+    "hired_reports_2002": 3036470,
+    "hired_reports_2022": 2184493,
+    "hired_reports_change_pct": -28.1,
+    "short_reports_2002": 2108762,
+    "short_reports_2022": 1142508,
+    "short_change_pct": -45.8,
+    "longer_reports_2002": 927708,
+    "longer_reports_2022": 1041985,
+    "longer_change_pct": 12.3,
+    "longer_share_2002": 0.306,
+    "longer_share_2022": 0.477,
+    "labor_exp_real2022_2002_bn": 34.4,
+    "labor_exp_real2022_2022_bn": 51.9,
+    "contract_labor_real_change_pct": 87.7,
+    "labor_share_opex_2002": 0.127,
+    "labor_share_opex_2022": 0.122,
+    "machinery_per_farm_real2022_2002": 100328,
+    "machinery_per_farm_real2022_2022": 164202,
+    "tractors_ge100hp_share_2002": 0.242,
+    "tractors_ge100hp_share_2022": 0.331,
+    "nci_per_farm_real2022_2002": 29751,
+    "nci_per_farm_real2022_2022": 79790,
+    "share_farms_with_gain_2002": 0.467,
+    "share_farms_with_gain_2022": 0.429,
+    "precision_share_2022": 0.119
+  },
+  "county": {
+    "n_counties_share": 2918,
+    "share_counties_longer_share_rose": 0.888,
+    "median_longer_share_2002": 0.29,
+    "median_longer_share_2022": 0.454,
+    "median_change_pp": 16.1,
+    "share_counties_short_declined": 0.852,
+    "n_counties_fig3": 2975,
+    "spearman_labor_share_vs_precision": -0.388,
+    "n_counties_longer_share_rose": 2590,
+    "n_counties_longer_count_rose": 1916,
+    "share_counties_longer_count_rose": 0.657,
+    "n_counties_share_up_count_down": 768,
+    "n_counties_all_reports_fell": 2181,
+    "examples": [
+      {
+        "id": "29101",
+        "name": "Johnson",
+        "state": "MO",
+        "kind": "share up, count down",
+        "longer_2002": 363,
+        "longer_2022": 301,
+        "reports_2002": 963,
+        "reports_2022": 672,
+        "share_2002": 0.3769,
+        "share_2022": 0.4479
+      },
+      {
+        "id": "06107",
+        "name": "Tulare",
+        "state": "CA",
+        "kind": "share up, count down",
+        "longer_2002": 14275,
+        "longer_2022": 12440,
+        "reports_2002": 42190,
+        "reports_2022": 20531,
+        "share_2002": 0.3384,
+        "share_2022": 0.6059
+      },
+      {
+        "id": "06019",
+        "name": "Fresno",
+        "state": "CA",
+        "kind": "share up, count up",
+        "longer_2002": 18751,
+        "longer_2022": 22320,
+        "reports_2002": 69991,
+        "reports_2022": 40180,
+        "share_2002": 0.2679,
+        "share_2022": 0.5555
+      },
+      {
+        "id": "06053",
+        "name": "Monterey",
+        "state": "CA",
+        "kind": "share down",
+        "longer_2002": 17538,
+        "longer_2022": 16823,
+        "reports_2002": 31102,
+        "reports_2022": 30007,
+        "share_2002": 0.5639,
+        "share_2022": 0.5606
+      }
+    ],
+    "examples_rule": "Johnson County, MO (inspected by the student) plus, among comparable counties with >= 500 reports in 2002, the largest-base county in each group: share up and count down; share up and count up; share down."
+  },
+  "production_systems": {
+    "grain_oilseed": {
+      "label": "Grain and oilseed",
+      "n": 769,
+      "median_labor_share": 0.06,
+      "median_precision_share": 0.234,
+      "median_machinery_per_farm": 251119,
+      "spearman_rho": -0.411,
+      "pooled_precision_share": 0.237
+    },
+    "other_crop": {
+      "label": "Cotton, tobacco and hay",
+      "n": 81,
+      "median_labor_share": 0.129,
+      "median_precision_share": 0.115,
+      "median_machinery_per_farm": 153794,
+      "spearman_rho": -0.29,
+      "pooled_precision_share": 0.117
+    },
+    "specialty_crop": {
+      "label": "Specialty crops",
+      "n": 246,
+      "median_labor_share": 0.299,
+      "median_precision_share": 0.044,
+      "median_machinery_per_farm": 94553,
+      "spearman_rho": -0.166,
+      "pooled_precision_share": 0.059
+    },
+    "cattle": {
+      "label": "Cattle",
+      "n": 398,
+      "median_labor_share": 0.079,
+      "median_precision_share": 0.054,
+      "median_machinery_per_farm": 105786,
+      "spearman_rho": -0.455,
+      "pooled_precision_share": 0.072
+    },
+    "intensive_lvst": {
+      "label": "Dairy, poultry and hogs",
+      "n": 464,
+      "median_labor_share": 0.062,
+      "median_precision_share": 0.053,
+      "median_machinery_per_farm": 116429,
+      "spearman_rho": 0.24,
+      "pooled_precision_share": 0.078
+    },
+    "mixed": {
+      "label": "Mixed (no dominant group)",
+      "n": 757,
+      "median_labor_share": 0.117,
+      "median_precision_share": 0.06,
+      "median_machinery_per_farm": 104071,
+      "spearman_rho": -0.286,
+      "pooled_precision_share": 0.088
+    },
+    "undetermined": {
+      "label": "Undetermined (suppressed data)",
+      "n": 260,
+      "median_labor_share": 0.124,
+      "median_precision_share": 0.052,
+      "median_machinery_per_farm": 111793,
+      "spearman_rho": -0.371,
+      "pooled_precision_share": 0.092
+    }
+  },
+  "production_system_tests": {
+    "kruskal_labor_H": 1026.5,
+    "kruskal_precision_H": 1003.5,
+    "rho_six_systems": -0.379,
+    "rho_six_systems_centered": -0.237,
+    "n_six_systems": 2715,
+    "rho_precision_machinery": 0.847,
+    "rho_precision_sales_per_farm": 0.689,
+    "threshold_sensitivity": {
+      "40": {
+        "grain_oilseed": {
+          "n": 899,
+          "median_labor": 0.063,
+          "median_precision": 0.217
+        },
+        "other_crop": {
+          "n": 138,
+          "median_labor": 0.124,
+          "median_precision": 0.096
+        },
+        "specialty_crop": {
+          "n": 318,
+          "median_labor": 0.284,
+          "median_precision": 0.043
+        },
+        "cattle": {
+          "n": 529,
+          "median_labor": 0.087,
+          "median_precision": 0.049
+        },
+        "intensive_lvst": {
+          "n": 576,
+          "median_labor": 0.071,
+          "median_precision": 0.056
+        },
+        "mixed": {
+          "n": 252,
+          "median_labor": 0.125,
+          "median_precision": 0.049
+        }
+      },
+      "60": {
+        "grain_oilseed": {
+          "n": 577,
+          "median_labor": 0.059,
+          "median_precision": 0.248
+        },
+        "other_crop": {
+          "n": 51,
+          "median_labor": 0.116,
+          "median_precision": 0.123
+        },
+        "specialty_crop": {
+          "n": 174,
+          "median_labor": 0.327,
+          "median_precision": 0.044
+        },
+        "cattle": {
+          "n": 285,
+          "median_labor": 0.079,
+          "median_precision": 0.054
+        },
+        "intensive_lvst": {
+          "n": 361,
+          "median_labor": 0.053,
+          "median_precision": 0.05
+        },
+        "mixed": {
+          "n": 1316,
+          "median_labor": 0.109,
+          "median_precision": 0.067
+        }
+      }
+    }
+  },
+  "h2a": {
+    "fy2026_certified_cases": 23710,
+    "fy2026_certified_positions": 435980,
+    "median_certified_duration_days": 248.0,
+    "share_positions_flc": 0.442,
+    "by_region": {
+      "Midwest": {
+        "share_positions": 0.157,
+        "index": 11.4
+      },
+      "Northeast": {
+        "share_positions": 0.053,
+        "index": 11.9
+      },
+      "South": {
+        "share_positions": 0.515,
+        "index": 37.6
+      },
+      "West": {
+        "share_positions": 0.275,
+        "index": 15.0
+      }
+    },
+    "top_states_index": {
+      "GA": 104.8,
+      "NV": 86.8,
+      "LA": 75.0,
+      "AZ": 66.9,
+      "FL": 65.9,
+      "NC": 50.0
+    },
+    "share_positions_crop_nursery_laborers": 0.812,
+    "share_positions_equipment_operators": 0.099,
+    "median_county_index": 6.2,
+    "counties_index_over_100": 93,
+    "share_counties_zero": 0.111,
+    "spearman_index_vs_short_change": {
+      "rho": -0.103,
+      "p": 7.145151810186753e-08,
+      "n": 2728
+    },
+    "ers_fy2005_positions_context": 48000,
+    "ers_fy2024_positions_context": 385000,
+    "national_index": 20.0,
+    "mapped_positions": 435064.6,
+    "positions_outside_map": {
+      "Puerto Rico municipios": 887.0,
+      "Virginia independent cities": 11.7,
+      "Alaska boroughs": 10.0,
+      "District of Columbia": 5.1,
+      "St. Louis city, MO": 0.6
+    },
+    "positions_not_located": 1.0,
+    "rho_allocation_methods": 0.89,
+    "positions_not_reported_us": 27.4
+  },
+  "naws": {
+    "1997-98": {
+      "foreign_born_share": 0.81,
+      "mean_age": 31.375,
+      "share_age_45_plus": 0.149,
+      "migrant_share": 0.593,
+      "n_unweighted": 4199.0
+    },
+    "2001-02": {
+      "foreign_born_share": 0.752,
+      "mean_age": 33.113,
+      "share_age_45_plus": 0.185,
+      "migrant_share": 0.417,
+      "n_unweighted": 6472.0
+    },
+    "2011-12": {
+      "foreign_born_share": 0.706,
+      "mean_age": 37.268,
+      "share_age_45_plus": 0.286,
+      "migrant_share": 0.171,
+      "n_unweighted": 3025.0
+    },
+    "2021-22": {
+      "foreign_born_share": 0.68,
+      "mean_age": 39.433,
+      "share_age_45_plus": 0.361,
+      "migrant_share": 0.148,
+      "n_unweighted": 2598.0
+    }
+  },
+  "fmpc_us_pct": {
+    "internet_access": {
+      "2013": 67.0,
+      "2015": 70.0,
+      "2017": 73.0,
+      "2019": 75.0,
+      "2021": 82.0,
+      "2023": 85.0,
+      "2025": 85.0
+    },
+    "precision_ag_practices": {
+      "2021": 25.0,
+      "2023": 27.0,
+      "2025": 22.0
+    },
+    "purchase_inputs_online": {
+      "2013": 16.0,
+      "2015": 19.0,
+      "2017": 24.0,
+      "2019": 24.0,
+      "2021": 29.0,
+      "2023": 32.0,
+      "2025": 50.0
+    },
+    "smartphone": {
+      "2021": 77.0,
+      "2023": 82.0,
+      "2025": 82.0
+    }
+  },
+  "economic_class_2022": {
+    "ge_1m_share_farms": 0.057,
+    "ge_1m_share_nci": 0.859,
+    "ge_1m_share_sales": 0.788,
+    "ge_1m_share_hired": 0.526,
+    "ge_1m_precision_rate": 0.393,
+    "lt_1k_precision_rate": 0.026,
+    "max_precision_rate": 0.468,
+    "max_precision_label": "$500k\u20131M",
+    "lt_50k_combined_nci_usd": -9479071000.0,
+    "n_classes_negative_nci": 5,
+    "negative_classes_nci_usd": -9755327000.0,
+    "negative_classes_max_sales_label": "$10k\u201325k",
+    "positive_classes_nci_usd": 161395068000.0,
+    "ge_1m_share_of_positive_nci": 0.807
+  },
+  "fiws_net_farm_income_real2022_bn": {
+    "2002": 61.2,
+    "2007": 95.7,
+    "2012": 122.1,
+    "2017": 89.4,
+    "2022": 182.0,
+    "2024": 120.8,
+    "2025": 148.8,
+    "2026": 140.7
+  },
+  "deflator": "BEA chain-type GDP price index (2026=100) from ERS FIWS, re-based to 2022"
+}

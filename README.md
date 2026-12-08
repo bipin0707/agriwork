@@ -46,7 +46,21 @@ The research workflow separates source acquisition, cleaning, integration, analy
 
 ### Access the analytical data
 
-The current public release embeds the analytical data directly in `index.html`. Open the [interactive website](https://bipin0707.github.io/agriwork/) and use its analytical-data download controls or figure-specific CSV links. Separate dataset files and the accompanying article are not yet included in this public repository; the academic submission is maintained separately.
+The current public release embeds the analytical data directly in `index.html`. Open the [interactive website](https://bipin0707.github.io/agriwork/) and use its analytical-data download controls or figure-specific CSV links. The analytical datasets and accompanying research
+documentation are also available directly in this repository.
+
+- [Analytical datasets](data/)
+- [Dataset guide](data/README.md)
+- [Data dictionary](data/DATA_DICTIONARY.md)
+- [Research article](docs/ARTICLE.md)
+- [Rendered research article](docs/ARTICLE.html)
+- [Data sources and citations](docs/DATA_SOURCES.md)
+- [Glossary](docs/GLOSSARY.md)
+- [Indicator dictionary](docs/INDICATOR_DICTIONARY.md)
+- [Event evidence catalog](docs/EVENT_EVIDENCE_CATALOG.md)
+
+The complete academic submission and AI prompt archive
+are maintained separately.
 
 ### Interpretation and limitations
 
@@ -78,6 +92,8 @@ agriwork/
 ├── index.html               # Self-contained interactive visualization
 ├── README.md                # Project overview and usage
 ├── THIRD_PARTY_NOTICES.md   # Bundled code licenses and data notices
+├── data/                    # Analytical datasets and dictionary
+├── docs/                    # Research article and documentation
 └── .nojekyll                # Serve static files on GitHub Pages
 ```
 
